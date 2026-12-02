@@ -37,20 +37,6 @@ Beyond basic currency conversion, GlassFX offers a complete workspace for explor
 
 ---
 
-## 🖥️ Application Showcase
-
-Add your application screenshots inside `docs/screenshots/`.
-
-| Dashboard | Currency Converter |
-| :-------: | :----------------: |
-|           |                    |
-
-| Exchange Analytics | Currency Comparison |
-| :----------------: | :-----------------: |
-|                    |                     |
-
----
-
 ## 🚀 Core Features
 
 ### 📊 01. Smart Dashboard
