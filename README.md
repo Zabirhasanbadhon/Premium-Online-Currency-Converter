@@ -462,7 +462,13 @@ The application does not execute financial transactions or exchange actual money
 
 ## 👨‍💻 Developer
 
-**ZaBir Hasan**
+<p align="center">
+  <b>ZaBir Hasan</b>
+  <br />
+  Python Developer | Machine Learning Enthusiast
+  <br />
+  🌐 <a href="https://www.zabirhasan.com">www.zabirhasan.com</a>
+</p>
 
 <p align="center">
   <strong>Currency Conversion, Reimagined.</strong>
