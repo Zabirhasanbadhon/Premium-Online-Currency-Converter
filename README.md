@@ -463,7 +463,7 @@ The application does not execute financial transactions or exchange actual money
 ## 👨‍💻 Developer
 
 <p align="center">
-  <b>ZaBir Hasan</b>
+  <b>Zabir Hasan</b>
   <br />
   Python Developer | Machine Learning Enthusiast
   <br />
